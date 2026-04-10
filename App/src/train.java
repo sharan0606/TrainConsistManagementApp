@@ -4,21 +4,24 @@ public class train {
 
     public static void main(String[] args) {
 
-        System.out.println("=== UC5: Preserve Insertion Order (LinkedHashSet) ===");
+        System.out.println("=== UC6: Map Bogie to Capacity (HashMap) ===");
 
-        // 🔹 Create LinkedHashSet
-        LinkedHashSet<String> train = new LinkedHashSet<>();
+        // 🔹 Create HashMap
+        HashMap<String, Integer> bogieCapacity = new HashMap<>();
 
-        // 🔹 Add bogies
-        train.add("Engine");
-        train.add("Sleeper");
-        train.add("Cargo");
-        train.add("Guard");
+        // 🔹 Insert data (key = bogie, value = capacity)
+        bogieCapacity.put("Sleeper", 72);
+        bogieCapacity.put("AC Chair", 60);
+        bogieCapacity.put("First Class", 24);
 
-        // 🔹 Add duplicate (will be ignored)
-        train.add("Sleeper");
+        // 🔹 Display all entries
+        System.out.println("Bogie Capacity Details:");
 
-        // 🔹 Display final formation
-        System.out.println("Train Formation: " + train);
+        for (Map.Entry<String, Integer> entry : bogieCapacity.entrySet()) {
+            System.out.println(entry.getKey() + " -> " + entry.getValue());
+        }
+
+        // 🔹 Example lookup
+        System.out.println("\nCapacity of Sleeper: " + bogieCapacity.get("Sleeper"));
     }
 }
