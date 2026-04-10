@@ -1,27 +1,21 @@
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
 
 public class train {
 
     public static void main(String[] args) {
 
-        System.out.println("=== UC6: Map Bogie to Capacity (HashMap) ===");
+        // Welcome message
+        System.out.println("=== Train Consist Management App ===");
 
-        // 🔹 Create HashMap
-        HashMap<String, Integer> bogieCapacity = new HashMap<>();
+        // Initialize empty train consist (dynamic list)
+        List<String> trainConsist = new ArrayList<>();
 
-        // 🔹 Insert data (key = bogie, value = capacity)
-        bogieCapacity.put("Sleeper", 72);
-        bogieCapacity.put("AC Chair", 60);
-        bogieCapacity.put("First Class", 24);
+        // Display initial state
+        System.out.println("Train consist initialized successfully.");
+        System.out.println("Initial number of bogies: " + trainConsist.size());
 
-        // 🔹 Display all entries
-        System.out.println("Bogie Capacity Details:");
-
-        for (Map.Entry<String, Integer> entry : bogieCapacity.entrySet()) {
-            System.out.println(entry.getKey() + " -> " + entry.getValue());
-        }
-
-        // 🔹 Example lookup
-        System.out.println("\nCapacity of Sleeper: " + bogieCapacity.get("Sleeper"));
+        // Program continues...
+        System.out.println("System ready for further operations.");
     }
 }
