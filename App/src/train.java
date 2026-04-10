@@ -4,17 +4,32 @@ public class train {
 
     public static void main(String[] args) {
 
-        // 🔹 Welcome Message
-        System.out.println("=== Train Consist Management App ===");
+        System.out.println("=== UC2: Add Passenger Bogies ===");
 
-        // 🔹 Initialize empty train consist
+        // 🔹 Create ArrayList
         List<String> bogies = new ArrayList<>();
 
-        // 🔹 Display initial count
-        System.out.println("Train consist initialized successfully.");
-        System.out.println("Initial Bogie Count: " + bogies.size());
+        // 🔹 Add bogies
+        bogies.add("Sleeper");
+        bogies.add("AC Chair");
+        bogies.add("First Class");
 
-        // 🔹 Program continues
-        System.out.println("System is ready for further operations...");
+        // 🔹 Display after insertion
+        System.out.println("After Adding Bogies: " + bogies);
+
+        // 🔹 Remove one bogie
+        bogies.remove("AC Chair");
+
+        System.out.println("After Removing AC Chair: " + bogies);
+
+        // 🔹 Check existence
+        if (bogies.contains("Sleeper")) {
+            System.out.println("Sleeper bogie exists ✅");
+        } else {
+            System.out.println("Sleeper bogie does not exist ❌");
+        }
+
+        // 🔹 Final state
+        System.out.println("Final Bogie List: " + bogies);
     }
 }
