@@ -4,19 +4,30 @@ public class train {
 
     public static void main(String[] args) {
 
-        System.out.println("=== UC3: Track Unique Bogie IDs (HashSet) ===");
+        System.out.println("=== UC4: Maintain Ordered Train Consist (LinkedList) ===");
 
-        // 🔹 Create HashSet (no duplicates allowed)
-        Set<String> bogieIds = new HashSet<>();
+        // 🔹 Create LinkedList
+        LinkedList<String> train = new LinkedList<>();
 
-        // 🔹 Add bogie IDs (including duplicates)
-        bogieIds.add("BG101");
-        bogieIds.add("BG205");
-        bogieIds.add("BG101"); // duplicate
-        bogieIds.add("BG309");
-        bogieIds.add("BG205"); // duplicate
+        // 🔹 Add bogies
+        train.add("Engine");
+        train.add("Sleeper");
+        train.add("AC");
+        train.add("Cargo");
+        train.add("Guard");
 
-        // 🔹 Display result
-        System.out.println("Unique Bogie IDs: " + bogieIds);
+        System.out.println("Initial Train: " + train);
+
+        // 🔹 Insert Pantry Car at position 2
+        train.add(2, "Pantry");
+
+        System.out.println("After Adding Pantry at index 2: " + train);
+
+        // 🔹 Remove first and last bogie
+        train.removeFirst();
+        train.removeLast();
+
+        // 🔹 Final result
+        System.out.println("Final Train Consist: " + train);
     }
 }
